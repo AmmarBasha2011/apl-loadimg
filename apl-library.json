@@ -1,0 +1,20 @@
+{
+  "name": "loadimg",
+  "package": "loadimg",
+  "version": "1.0.0",
+  "title": "مكتبة loadimg — مكتبة loadimg للغة APL للغة APL",
+  "description": "مكتبة loadimg للغة APL. كلمات عربية للغة APL تلف حزمة loadimg.",
+  "entry": "loadimg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "loadimg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "loadimg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-loadimg"
+}

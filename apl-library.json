@@ -3,7 +3,7 @@
  "package": "loadimg",
  "version": "1.0.0",
  "title": "مكتبة loadimg للغة APL",
- "description": "مكتبة loadimg للغة APL. كلمات عربية للغة APL تلف حزمة loadimg.",
+ "description": "تحميل الصور من مصادرها بأسماء عربية: الملفات والواجهة الرئيسية.",
  "entry": "loadimg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

@@ -3,13 +3,16 @@
   "package": "loadimg",
   "version": "1.0.0",
   "title": "مكتبة loadimg للغة APL",
-  "description": "تحميل الصور من مصادرها بأسماء عربية: الملفات والواجهة الرئيسية.",
+  "description": "تحميل الصور من مصادرها بأسماء عربية: الملفات والواجهة الرئيسية. Needs Pillow, numpy and tqdm as well as requests; its metadata declares only a testing extra.",
   "entry": "loadimg_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
     "loadimg",
-    "requests"
+    "requests",
+    "Pillow",
+    "numpy",
+    "tqdm"
   ],
   "libraries": [],
   "keywords": [
